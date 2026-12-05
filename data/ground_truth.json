@@ -1,0 +1,2637 @@
+[
+  {
+    "record_id": "TKT-001",
+    "category": "formal_multi",
+    "text": "Dear Support Team, my name is Rahul Sharma and my account ACC-2026-001 has been billed twice. Please reach me at rahul.sharma@example.com or +91 9876543210. I am writing from Pune, Maharashtra.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 30,
+        "end": 42,
+        "expected_value": "Rahul Sharma"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 58,
+        "end": 70,
+        "expected_value": "ACC-2026-001"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 113,
+        "end": 137,
+        "expected_value": "rahul.sharma@example.com"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 141,
+        "end": 155,
+        "expected_value": "+91 9876543210"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 175,
+        "end": 179,
+        "expected_value": "Pune"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 181,
+        "end": 192,
+        "expected_value": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-002",
+    "category": "formal_multi",
+    "text": "Hello, I am Priya Nair (Customer ID: CUST-102938). Kindly update my registered address in Kochi and confirm via priya.nair@samplemail.in or mobile +91-98450-11223.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 12,
+        "end": 22,
+        "expected_value": "Priya Nair"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 37,
+        "end": 48,
+        "expected_value": "CUST-102938"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 90,
+        "end": 95,
+        "expected_value": "Kochi"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 112,
+        "end": 136,
+        "expected_value": "priya.nair@samplemail.in"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 147,
+        "end": 162,
+        "expected_value": "+91-98450-11223"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-003",
+    "category": "formal_multi",
+    "text": "To Billing Desk, Account ACCT-449201 belonging to Vikramaditya Rao in Bengaluru requires a GST invoice copy sent to vikram.rao@corp-demo.org. Callback number: +91 9900112233.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 25,
+        "end": 36,
+        "expected_value": "ACCT-449201"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 50,
+        "end": 66,
+        "expected_value": "Vikramaditya Rao"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 70,
+        "end": 79,
+        "expected_value": "Bengaluru"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 116,
+        "end": 140,
+        "expected_value": "vikram.rao@corp-demo.org"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 159,
+        "end": 173,
+        "expected_value": "+91 9900112233"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-004",
+    "category": "formal_multi",
+    "text": "Good morning, Ananya Chatterjee here from Kolkata. My subscriber reference is SUB-2025-8841. Please call my landline 033-24567890 or write to ananya.c@demo-mail.net.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 14,
+        "end": 31,
+        "expected_value": "Ananya Chatterjee"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 42,
+        "end": 49,
+        "expected_value": "Kolkata"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 78,
+        "end": 91,
+        "expected_value": "SUB-2025-8841"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 117,
+        "end": 129,
+        "expected_value": "033-24567890"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 142,
+        "end": 164,
+        "expected_value": "ananya.c@demo-mail.net"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-005",
+    "category": "formal_multi",
+    "text": "Subject: KYC Re-verification for ACC-2026-104. Applicant: Siddharth Kulkarni, City: Nagpur, Phone: 09823012345, Email: siddharth.k@fictional.co.in.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 33,
+        "end": 45,
+        "expected_value": "ACC-2026-104"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 58,
+        "end": 76,
+        "expected_value": "Siddharth Kulkarni"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 84,
+        "end": 90,
+        "expected_value": "Nagpur"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 99,
+        "end": 110,
+        "expected_value": "09823012345"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 119,
+        "end": 146,
+        "expected_value": "siddharth.k@fictional.co.in"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-006",
+    "category": "formal_multi",
+    "text": "Respected Sir/Madam, I am Meera Iyer residing in Chennai. My profile CUST-774120 shows an expired card. Contact me on +91 9444012345 or meera.iyer@example.org.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 26,
+        "end": 36,
+        "expected_value": "Meera Iyer"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 49,
+        "end": 56,
+        "expected_value": "Chennai"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 69,
+        "end": 80,
+        "expected_value": "CUST-774120"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 118,
+        "end": 132,
+        "expected_value": "+91 9444012345"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 136,
+        "end": 158,
+        "expected_value": "meera.iyer@example.org"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-007",
+    "category": "formal_multi",
+    "text": "Requesting password reset for Rohan Deshmukh, account CID-550192. Primary email rohan.d@testdomain.in is inaccessible; call +91-20-25678901 in Pune.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 30,
+        "end": 44,
+        "expected_value": "Rohan Deshmukh"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 54,
+        "end": 64,
+        "expected_value": "CID-550192"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 80,
+        "end": 101,
+        "expected_value": "rohan.d@testdomain.in"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 124,
+        "end": 139,
+        "expected_value": "+91-20-25678901"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 143,
+        "end": 147,
+        "expected_value": "Pune"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-008",
+    "category": "formal_multi",
+    "text": "Hello Support, Neha Agarwal requesting plan upgrade on ACC-2025-992. Reachable at +91 9811223344 from New Delhi or neha.agarwal@demo.com.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 15,
+        "end": 27,
+        "expected_value": "Neha Agarwal"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 55,
+        "end": 67,
+        "expected_value": "ACC-2025-992"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 82,
+        "end": 96,
+        "expected_value": "+91 9811223344"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 102,
+        "end": 111,
+        "expected_value": "New Delhi"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 115,
+        "end": 136,
+        "expected_value": "neha.agarwal@demo.com"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-009",
+    "category": "formal_multi",
+    "text": "Kindly cancel auto-renewal for customer Arvind Krishnan (MEM-33819) located in Hyderabad. Send confirmation to arvind.k@example.net or +91 9701234567.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 40,
+        "end": 55,
+        "expected_value": "Arvind Krishnan"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 57,
+        "end": 66,
+        "expected_value": "MEM-33819"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 79,
+        "end": 88,
+        "expected_value": "Hyderabad"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 111,
+        "end": 131,
+        "expected_value": "arvind.k@example.net"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 135,
+        "end": 149,
+        "expected_value": "+91 9701234567"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-010",
+    "category": "formal_multi",
+    "text": "Dear Team, I, Kavita Joshi, noticed unauthorized login attempts on ACC-2026-412 from outside Jaipur. Please call 91 9829012345 or email kavita.joshi@mockmail.in.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 14,
+        "end": 26,
+        "expected_value": "Kavita Joshi"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 67,
+        "end": 79,
+        "expected_value": "ACC-2026-412"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 93,
+        "end": 99,
+        "expected_value": "Jaipur"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 113,
+        "end": 126,
+        "expected_value": "91 9829012345"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 136,
+        "end": 160,
+        "expected_value": "kavita.joshi@mockmail.in"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-011",
+    "category": "formal_multi",
+    "text": "Please escalate ticket for Deepak Verma, CUST-889012. Branch city is Lucknow. Direct phone: +91 9935011223, email: deepak.verma@sample.co.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 27,
+        "end": 39,
+        "expected_value": "Deepak Verma"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 41,
+        "end": 52,
+        "expected_value": "CUST-889012"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 69,
+        "end": 76,
+        "expected_value": "Lucknow"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 92,
+        "end": 106,
+        "expected_value": "+91 9935011223"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 115,
+        "end": 137,
+        "expected_value": "deepak.verma@sample.co"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-012",
+    "category": "formal_multi",
+    "text": "Hi, this is Sneha Reddy regarding refund under ACCT-2026-778. My office is in Visakhapatnam. You may reach me at sneha.reddy@example.com or 0891-2554321",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 12,
+        "end": 23,
+        "expected_value": "Sneha Reddy"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 47,
+        "end": 60,
+        "expected_value": "ACCT-2026-778"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 78,
+        "end": 91,
+        "expected_value": "Visakhapatnam"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 113,
+        "end": 136,
+        "expected_value": "sneha.reddy@example.com"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 140,
+        "end": 152,
+        "expected_value": "0891-2554321"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-013",
+    "category": "formal_multi",
+    "text": "Account closure confirmation requested by Manish Tiwari for UID-409182 in Bhopal. Phone: +91 9425012345, Email: manish.tiwari@demo.org.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 42,
+        "end": 55,
+        "expected_value": "Manish Tiwari"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 60,
+        "end": 70,
+        "expected_value": "UID-409182"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 74,
+        "end": 80,
+        "expected_value": "Bhopal"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 89,
+        "end": 103,
+        "expected_value": "+91 9425012345"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 112,
+        "end": 134,
+        "expected_value": "manish.tiwari@demo.org"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-014",
+    "category": "formal_multi",
+    "text": "Dear Customer Care, Pooja Malhotra writing from Chandigarh. Reference ACC-2026-509. Please text +91 9814012345 or email pooja.m@example.in.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 20,
+        "end": 34,
+        "expected_value": "Pooja Malhotra"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 48,
+        "end": 58,
+        "expected_value": "Chandigarh"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 70,
+        "end": 82,
+        "expected_value": "ACC-2026-509"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 96,
+        "end": 110,
+        "expected_value": "+91 9814012345"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 120,
+        "end": 138,
+        "expected_value": "pooja.m@example.in"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-015",
+    "category": "formal_multi",
+    "text": "Onboarding issue reported by Suresh Menon (CLI-991204) based in Thiruvananthapuram. Alternate contact suresh.menon@testmail.org and +91-94470-99887.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 29,
+        "end": 41,
+        "expected_value": "Suresh Menon"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 43,
+        "end": 53,
+        "expected_value": "CLI-991204"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 64,
+        "end": 82,
+        "expected_value": "Thiruvananthapuram"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 102,
+        "end": 127,
+        "expected_value": "suresh.menon@testmail.org"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 132,
+        "end": 147,
+        "expected_value": "+91-94470-99887"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-016",
+    "category": "formal_multi",
+    "text": "Tax certificate needed for Ritu Kapoor, Account ACC-2024-882, Mumbai. Dispatch to ritu.kapoor@fictional.com or call 022-26543210.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 27,
+        "end": 38,
+        "expected_value": "Ritu Kapoor"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 48,
+        "end": 60,
+        "expected_value": "ACC-2024-882"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 62,
+        "end": 68,
+        "expected_value": "Mumbai"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 82,
+        "end": 107,
+        "expected_value": "ritu.kapoor@fictional.com"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 116,
+        "end": 128,
+        "expected_value": "022-26543210"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-017",
+    "category": "formal_multi",
+    "text": "I am Karan Singhania from Gurugram. Unable to download statements for CUST-301944. Call +91 9810098100 or mail karan.s@example.co.in.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 5,
+        "end": 20,
+        "expected_value": "Karan Singhania"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 26,
+        "end": 34,
+        "expected_value": "Gurugram"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 70,
+        "end": 81,
+        "expected_value": "CUST-301944"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 88,
+        "end": 102,
+        "expected_value": "+91 9810098100"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 111,
+        "end": 132,
+        "expected_value": "karan.s@example.co.in"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-018",
+    "category": "formal_multi",
+    "text": "Support request from Divya Bansal (ACCT-712033) in Noida. Mobile number is +91 9871122334 and email is divya.bansal@mock.org.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 21,
+        "end": 33,
+        "expected_value": "Divya Bansal"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 35,
+        "end": 46,
+        "expected_value": "ACCT-712033"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 51,
+        "end": 56,
+        "expected_value": "Noida"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 75,
+        "end": 89,
+        "expected_value": "+91 9871122334"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 103,
+        "end": 124,
+        "expected_value": "divya.bansal@mock.org"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-019",
+    "category": "formal_multi",
+    "text": "Please update nominee name to Harshvardhan Patel on ACC-2026-331 registered at Ahmedabad. Reach +91 9825011223 or harsh.patel@demo.net.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 30,
+        "end": 48,
+        "expected_value": "Harshvardhan Patel"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 52,
+        "end": 64,
+        "expected_value": "ACC-2026-331"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 79,
+        "end": 88,
+        "expected_value": "Ahmedabad"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 96,
+        "end": 110,
+        "expected_value": "+91 9825011223"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 114,
+        "end": 134,
+        "expected_value": "harsh.patel@demo.net"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-020",
+    "category": "formal_multi",
+    "text": "Hello, Nandini Kulkarni here. My CUST-661209 API key stopped working in Pune. Notify nandini.k@example.com or +91 9765432109.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 7,
+        "end": 23,
+        "expected_value": "Nandini Kulkarni"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 33,
+        "end": 44,
+        "expected_value": "CUST-661209"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 72,
+        "end": 76,
+        "expected_value": "Pune"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 85,
+        "end": 106,
+        "expected_value": "nandini.k@example.com"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 110,
+        "end": 124,
+        "expected_value": "+91 9765432109"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-021",
+    "category": "formal_multi",
+    "text": "Shipment delay complaint by Rajeshwari Subramanian for CID-784512 in Coimbatore. Contact: +91 9842211334, raji.sub@sample.in.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 28,
+        "end": 50,
+        "expected_value": "Rajeshwari Subramanian"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 55,
+        "end": 65,
+        "expected_value": "CID-784512"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 69,
+        "end": 79,
+        "expected_value": "Coimbatore"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 90,
+        "end": 104,
+        "expected_value": "+91 9842211334"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 106,
+        "end": 124,
+        "expected_value": "raji.sub@sample.in"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-022",
+    "category": "formal_multi",
+    "text": "Dear Billing Support, please waive late fee on ACC-2026-615 held by Amitabh Sen in Guwahati. Email: amitabh.sen@example.org, Mobile: 09435012345.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 47,
+        "end": 59,
+        "expected_value": "ACC-2026-615"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 68,
+        "end": 79,
+        "expected_value": "Amitabh Sen"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 83,
+        "end": 91,
+        "expected_value": "Guwahati"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 100,
+        "end": 123,
+        "expected_value": "amitabh.sen@example.org"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 133,
+        "end": 144,
+        "expected_value": "09435012345"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-023",
+    "category": "formal_multi",
+    "text": "My name is Shreya Bhattacharya and I moved to Indore. Update account ACCT-556677 with phone +91 9826012345 and email shreya.b@demo-mail.com.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 11,
+        "end": 30,
+        "expected_value": "Shreya Bhattacharya"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 46,
+        "end": 52,
+        "expected_value": "Indore"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 69,
+        "end": 80,
+        "expected_value": "ACCT-556677"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 92,
+        "end": 106,
+        "expected_value": "+91 9826012345"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 117,
+        "end": 139,
+        "expected_value": "shreya.b@demo-mail.com"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-024",
+    "category": "formal_multi",
+    "text": "Urgent fraud alert for Gaurav Tripathi (CUST-442211) near Varanasi. Call immediately at +91 9415098765 or email gaurav.t@example.in.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 23,
+        "end": 38,
+        "expected_value": "Gaurav Tripathi"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 40,
+        "end": 51,
+        "expected_value": "CUST-442211"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 58,
+        "end": 66,
+        "expected_value": "Varanasi"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 88,
+        "end": 102,
+        "expected_value": "+91 9415098765"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 112,
+        "end": 131,
+        "expected_value": "gaurav.t@example.in"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-025",
+    "category": "formal_multi",
+    "text": "Kindly verify address proof for Tanvi Gokhale in Thane, Maharashtra. Account ACC-2026-908, email tanvi.g@sample.org, phone +91 9820198201.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 32,
+        "end": 45,
+        "expected_value": "Tanvi Gokhale"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 49,
+        "end": 54,
+        "expected_value": "Thane"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 56,
+        "end": 67,
+        "expected_value": "Maharashtra"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 77,
+        "end": 89,
+        "expected_value": "ACC-2026-908"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 97,
+        "end": 115,
+        "expected_value": "tanvi.g@sample.org"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 123,
+        "end": 137,
+        "expected_value": "+91 9820198201"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-026",
+    "category": "informal",
+    "text": "hi team pls check my acct ACC-2026-019 login broken!! call me 98765 43210 - Arjun Mehta",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 26,
+        "end": 38,
+        "expected_value": "ACC-2026-019"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 62,
+        "end": 73,
+        "expected_value": "98765 43210"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 76,
+        "end": 87,
+        "expected_value": "Arjun Mehta"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-027",
+    "category": "informal",
+    "text": "hey, charged 2x today on CUST-901234. ping me on whatsapp 9811122233 or kunal99@mail-demo.com thx",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 25,
+        "end": 36,
+        "expected_value": "CUST-901234"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 58,
+        "end": 68,
+        "expected_value": "9811122233"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 72,
+        "end": 93,
+        "expected_value": "kunal99@mail-demo.com"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-028",
+    "category": "informal",
+    "text": "im in Surat rn and card declined lol. check ACC-2025-404 pls, email dev.joshi@example.com",
+    "entities": [
+      {
+        "entity_type": "LOCATION",
+        "start": 6,
+        "end": 11,
+        "expected_value": "Surat"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 44,
+        "end": 56,
+        "expected_value": "ACC-2025-404"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 68,
+        "end": 89,
+        "expected_value": "dev.joshi@example.com"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-029",
+    "category": "informal",
+    "text": "yo support, Rhea D'Souza here. number changed to 9822098220 pls update for MEM-88712.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 12,
+        "end": 24,
+        "expected_value": "Rhea D'Souza"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 49,
+        "end": 59,
+        "expected_value": "9822098220"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 75,
+        "end": 84,
+        "expected_value": "MEM-88712"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-030",
+    "category": "informal",
+    "text": "otp not coming on my phone 9765012345!! stuck in Goa airport pls help asap",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 27,
+        "end": 37,
+        "expected_value": "9765012345"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 49,
+        "end": 52,
+        "expected_value": "Goa"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-031",
+    "category": "informal",
+    "text": "hey can u send invoice to nikhil.rao88@example.in? my cust id is CUST-334455 thx!",
+    "entities": [
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 26,
+        "end": 49,
+        "expected_value": "nikhil.rao88@example.in"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 65,
+        "end": 76,
+        "expected_value": "CUST-334455"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-032",
+    "category": "informal",
+    "text": "hi i'm rahul from pune, call 9890011223 about ACC-2026-077",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 7,
+        "end": 12,
+        "expected_value": "rahul"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 18,
+        "end": 22,
+        "expected_value": "pune"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 29,
+        "end": 39,
+        "expected_value": "9890011223"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 46,
+        "end": 58,
+        "expected_value": "ACC-2026-077"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-033",
+    "category": "informal",
+    "text": "pls delete my old email old.tanya@sample.net from ACCT-120098 asap - Tanya Kapoor",
+    "entities": [
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 24,
+        "end": 44,
+        "expected_value": "old.tanya@sample.net"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 50,
+        "end": 61,
+        "expected_value": "ACCT-120098"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 69,
+        "end": 81,
+        "expected_value": "Tanya Kapoor"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-034",
+    "category": "informal",
+    "text": "delivery guy lost in Whitefield, Bengaluru. ask him to call 9980123456!",
+    "entities": [
+      {
+        "entity_type": "LOCATION",
+        "start": 21,
+        "end": 31,
+        "expected_value": "Whitefield"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 33,
+        "end": 42,
+        "expected_value": "Bengaluru"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 60,
+        "end": 70,
+        "expected_value": "9980123456"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-035",
+    "category": "informal",
+    "text": "ugh app crashing after update :( acct SUB-445566 email samir.khan@demo.co.in",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 38,
+        "end": 48,
+        "expected_value": "SUB-445566"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 55,
+        "end": 76,
+        "expected_value": "samir.khan@demo.co.in"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-036",
+    "category": "informal",
+    "text": "need urgent callback +919820123456 regarding refund for Farhan Shaikh in Mumbai",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 21,
+        "end": 34,
+        "expected_value": "+919820123456"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 56,
+        "end": 69,
+        "expected_value": "Farhan Shaikh"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 73,
+        "end": 79,
+        "expected_value": "Mumbai"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-037",
+    "category": "informal",
+    "text": "hello!! Ishita Roy speaking, shifted to Salt Lake, Kolkata. mob 9830012345",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 8,
+        "end": 18,
+        "expected_value": "Ishita Roy"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 40,
+        "end": 49,
+        "expected_value": "Salt Lake"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 51,
+        "end": 58,
+        "expected_value": "Kolkata"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 64,
+        "end": 74,
+        "expected_value": "9830012345"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-038",
+    "category": "informal",
+    "text": "password reset link expired again :/ send new one to varun.nair@test.org for ACC-2026-221",
+    "entities": [
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 53,
+        "end": 72,
+        "expected_value": "varun.nair@test.org"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 77,
+        "end": 89,
+        "expected_value": "ACC-2026-221"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-039",
+    "category": "informal",
+    "text": "plz check why CUST-778899 got locked out while traveling in Mysuru. reach 9845566778",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 14,
+        "end": 25,
+        "expected_value": "CUST-778899"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 60,
+        "end": 66,
+        "expected_value": "Mysuru"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 74,
+        "end": 84,
+        "expected_value": "9845566778"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-040",
+    "category": "informal",
+    "text": "hey its Zoya Merchant, pls mail receipt to zoya.m@example.com thx a ton",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 8,
+        "end": 21,
+        "expected_value": "Zoya Merchant"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 43,
+        "end": 61,
+        "expected_value": "zoya.m@example.com"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-041",
+    "category": "informal",
+    "text": "wrong tax rate charged on ACCT-998811 im based in Chandigarh not Delhi",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 26,
+        "end": 37,
+        "expected_value": "ACCT-998811"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 50,
+        "end": 60,
+        "expected_value": "Chandigarh"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 65,
+        "end": 70,
+        "expected_value": "Delhi"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-042",
+    "category": "informal",
+    "text": "can u call 98760 54321 after 5pm? - Nitin Gokhale",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 11,
+        "end": 22,
+        "expected_value": "98760 54321"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 36,
+        "end": 49,
+        "expected_value": "Nitin Gokhale"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-043",
+    "category": "informal",
+    "text": "bro my ACC-2026-812 dashboard is blank. email rohit.saini@demo.in when fixed",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 7,
+        "end": 19,
+        "expected_value": "ACC-2026-812"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 46,
+        "end": 65,
+        "expected_value": "rohit.saini@demo.in"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-044",
+    "category": "informal",
+    "text": "hello from Ranchi! pls activate CID-112233 for Pallavi Sinha ph 9431122334",
+    "entities": [
+      {
+        "entity_type": "LOCATION",
+        "start": 11,
+        "end": 17,
+        "expected_value": "Ranchi"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 32,
+        "end": 42,
+        "expected_value": "CID-112233"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 47,
+        "end": 60,
+        "expected_value": "Pallavi Sinha"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 64,
+        "end": 74,
+        "expected_value": "9431122334"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-045",
+    "category": "informal",
+    "text": "app says invalid mobile for 09811098110 pls fix for Yashwant Kulkarni",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 28,
+        "end": 39,
+        "expected_value": "09811098110"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 52,
+        "end": 69,
+        "expected_value": "Yashwant Kulkarni"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-046",
+    "category": "informal",
+    "text": "hey, aditi sharma here, email aditi.sharma22@example.com acct CUST-515151",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 5,
+        "end": 17,
+        "expected_value": "aditi sharma"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 30,
+        "end": 56,
+        "expected_value": "aditi.sharma22@example.com"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 62,
+        "end": 73,
+        "expected_value": "CUST-515151"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-047",
+    "category": "informal",
+    "text": "any update on ticket?? call 91-9886012345 in Mangaluru",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 28,
+        "end": 41,
+        "expected_value": "91-9886012345"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 45,
+        "end": 54,
+        "expected_value": "Mangaluru"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-048",
+    "category": "informal",
+    "text": "pls link work.kabir@sample.co to ACC-2026-305 thanks - Kabir Kulkarni",
+    "entities": [
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 9,
+        "end": 29,
+        "expected_value": "work.kabir@sample.co"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 33,
+        "end": 45,
+        "expected_value": "ACC-2026-305"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 55,
+        "end": 69,
+        "expected_value": "Kabir Kulkarni"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-049",
+    "category": "informal",
+    "text": "stuck at payment page in Vadodara, phone 9824055667 id UID-665544",
+    "entities": [
+      {
+        "entity_type": "LOCATION",
+        "start": 25,
+        "end": 33,
+        "expected_value": "Vadodara"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 41,
+        "end": 51,
+        "expected_value": "9824055667"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 55,
+        "end": 65,
+        "expected_value": "UID-665544"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-050",
+    "category": "informal",
+    "text": "hi Nisha Hegde wants to pause SUB-909090 till next month, email nisha.h@mock.in",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 3,
+        "end": 14,
+        "expected_value": "Nisha Hegde"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 30,
+        "end": 40,
+        "expected_value": "SUB-909090"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 64,
+        "end": 79,
+        "expected_value": "nisha.h@mock.in"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-051",
+    "category": "multi_same_type",
+    "text": "Please transfer ownership from Aarav Malhotra to Bhavna Malhotra on account ACC-2026-111.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 31,
+        "end": 45,
+        "expected_value": "Aarav Malhotra"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 49,
+        "end": 64,
+        "expected_value": "Bhavna Malhotra"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 76,
+        "end": 88,
+        "expected_value": "ACC-2026-111"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-052",
+    "category": "multi_same_type",
+    "text": "Primary mobile +91 9876543210 is unreachable; please try alternate number +91 9822011223.",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 15,
+        "end": 29,
+        "expected_value": "+91 9876543210"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 74,
+        "end": 88,
+        "expected_value": "+91 9822011223"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-053",
+    "category": "multi_same_type",
+    "text": "Send billing alerts to both finance@acme-demo.in and sanjay.gupta@example.com.",
+    "entities": [
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 28,
+        "end": 48,
+        "expected_value": "finance@acme-demo.in"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 53,
+        "end": 77,
+        "expected_value": "sanjay.gupta@example.com"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-054",
+    "category": "multi_same_type",
+    "text": "I relocated from Jaipur to Pune and need my branch updated.",
+    "entities": [
+      {
+        "entity_type": "LOCATION",
+        "start": 17,
+        "end": 23,
+        "expected_value": "Jaipur"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 27,
+        "end": 31,
+        "expected_value": "Pune"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-055",
+    "category": "multi_same_type",
+    "text": "Merge old account ACC-2024-010 into new account ACC-2026-010 please.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 18,
+        "end": 30,
+        "expected_value": "ACC-2024-010"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 48,
+        "end": 60,
+        "expected_value": "ACC-2026-010"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-056",
+    "category": "multi_same_type",
+    "text": "Authorized contacts are Chirag Desai (+91 9825098250) and Leena Desai (+91 9825098251).",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 24,
+        "end": 36,
+        "expected_value": "Chirag Desai"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 38,
+        "end": 52,
+        "expected_value": "+91 9825098250"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 58,
+        "end": 69,
+        "expected_value": "Leena Desai"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 71,
+        "end": 85,
+        "expected_value": "+91 9825098251"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-057",
+    "category": "multi_same_type",
+    "text": "Courier pickup is in Noida and drop-off is in Gurugram for CUST-118822.",
+    "entities": [
+      {
+        "entity_type": "LOCATION",
+        "start": 21,
+        "end": 26,
+        "expected_value": "Noida"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 46,
+        "end": 54,
+        "expected_value": "Gurugram"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 59,
+        "end": 70,
+        "expected_value": "CUST-118822"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-058",
+    "category": "multi_same_type",
+    "text": "Replace email tarun.old@example.org with tarun.new@example.org for Tarun Bhatia.",
+    "entities": [
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 14,
+        "end": 35,
+        "expected_value": "tarun.old@example.org"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 41,
+        "end": 62,
+        "expected_value": "tarun.new@example.org"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 67,
+        "end": 79,
+        "expected_value": "Tarun Bhatia"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-059",
+    "category": "multi_same_type",
+    "text": "Three team members need access: Swati Nair, Pranav Kulkarni, and Deepa Krishnan.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 32,
+        "end": 42,
+        "expected_value": "Swati Nair"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 44,
+        "end": 59,
+        "expected_value": "Pranav Kulkarni"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 65,
+        "end": 79,
+        "expected_value": "Deepa Krishnan"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-060",
+    "category": "multi_same_type",
+    "text": "Duplicate accounts CUST-100201 and CUST-100202 share email mohit.raina@sample.in.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 19,
+        "end": 30,
+        "expected_value": "CUST-100201"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 35,
+        "end": 46,
+        "expected_value": "CUST-100202"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 59,
+        "end": 80,
+        "expected_value": "mohit.raina@sample.in"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-061",
+    "category": "multi_same_type",
+    "text": "Office landline 080-41234567 and mobile +91 9845098450 are both active in Bengaluru.",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 16,
+        "end": 28,
+        "expected_value": "080-41234567"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 40,
+        "end": 54,
+        "expected_value": "+91 9845098450"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 74,
+        "end": 83,
+        "expected_value": "Bengaluru"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-062",
+    "category": "multi_same_type",
+    "text": "Our Chennai warehouse and Hyderabad hub report sync delays on ACCT-300400.",
+    "entities": [
+      {
+        "entity_type": "LOCATION",
+        "start": 4,
+        "end": 11,
+        "expected_value": "Chennai"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 26,
+        "end": 35,
+        "expected_value": "Hyderabad"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 62,
+        "end": 73,
+        "expected_value": "ACCT-300400"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-063",
+    "category": "multi_same_type",
+    "text": "CC audit1@demo.org, audit2@demo.org and priyanka.m@example.com on the closure receipt.",
+    "entities": [
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 3,
+        "end": 18,
+        "expected_value": "audit1@demo.org"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 20,
+        "end": 35,
+        "expected_value": "audit2@demo.org"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 40,
+        "end": 62,
+        "expected_value": "priyanka.m@example.com"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-064",
+    "category": "multi_same_type",
+    "text": "Caller Harishankar Pillai gave two numbers: 9847012345 and 9447112233.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 7,
+        "end": 25,
+        "expected_value": "Harishankar Pillai"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 44,
+        "end": 54,
+        "expected_value": "9847012345"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 59,
+        "end": 69,
+        "expected_value": "9447112233"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-065",
+    "category": "multi_same_type",
+    "text": "Transfer balance from MEM-2025-101 to MEM-2026-202 for Rashi Saxena.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 22,
+        "end": 34,
+        "expected_value": "MEM-2025-101"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 38,
+        "end": 50,
+        "expected_value": "MEM-2026-202"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 55,
+        "end": 67,
+        "expected_value": "Rashi Saxena"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-066",
+    "category": "single_pii",
+    "text": "Please send the latest terms of service to amit.k@example.com.",
+    "entities": [
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 43,
+        "end": 61,
+        "expected_value": "amit.k@example.com"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-067",
+    "category": "single_pii",
+    "text": "Can someone call me back on +91 9811198111 regarding my subscription?",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 28,
+        "end": 42,
+        "expected_value": "+91 9811198111"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-068",
+    "category": "single_pii",
+    "text": "Ticket raised on behalf of Neha Deshpande for delayed onboarding.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 27,
+        "end": 41,
+        "expected_value": "Neha Deshpande"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-069",
+    "category": "single_pii",
+    "text": "Is your same-day courier service currently available in Pune?",
+    "entities": [
+      {
+        "entity_type": "LOCATION",
+        "start": 56,
+        "end": 60,
+        "expected_value": "Pune"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-070",
+    "category": "single_pii",
+    "text": "Please unlock ACC-2026-555 after password retry limit.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 14,
+        "end": 26,
+        "expected_value": "ACC-2026-555"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-071",
+    "category": "single_pii",
+    "text": "Where do I download my tax invoice for CUST-819203?",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 39,
+        "end": 50,
+        "expected_value": "CUST-819203"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-072",
+    "category": "single_pii",
+    "text": "My colleague Sandeep Chawla cannot see the export button.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 13,
+        "end": 27,
+        "expected_value": "Sandeep Chawla"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-073",
+    "category": "single_pii",
+    "text": "We are experiencing regional latency spikes from Mumbai today.",
+    "entities": [
+      {
+        "entity_type": "LOCATION",
+        "start": 49,
+        "end": 55,
+        "expected_value": "Mumbai"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-074",
+    "category": "single_pii",
+    "text": "Kindly unsubscribe newsletter.user@demo.net from marketing emails.",
+    "entities": [
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 19,
+        "end": 43,
+        "expected_value": "newsletter.user@demo.net"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-075",
+    "category": "single_pii",
+    "text": "Please verify whether 011-23456789 is still listed on file.",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 22,
+        "end": 34,
+        "expected_value": "011-23456789"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-076",
+    "category": "single_pii",
+    "text": "Customer Varsha Gokarn requested a dark-mode toggle in the portal.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 9,
+        "end": 22,
+        "expected_value": "Varsha Gokarn"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-077",
+    "category": "single_pii",
+    "text": "Do you have a walk-in service center in Ahmedabad?",
+    "entities": [
+      {
+        "entity_type": "LOCATION",
+        "start": 40,
+        "end": 49,
+        "expected_value": "Ahmedabad"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-078",
+    "category": "single_pii",
+    "text": "Status check on migration for ACCT-600712.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 30,
+        "end": 41,
+        "expected_value": "ACCT-600712"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-079",
+    "category": "single_pii",
+    "text": "Reply directly to devops-alerts@sample.org once maintenance ends.",
+    "entities": [
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 18,
+        "end": 42,
+        "expected_value": "devops-alerts@sample.org"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-080",
+    "category": "single_pii",
+    "text": "Please text the verification code to +91 9910099100.",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 37,
+        "end": 51,
+        "expected_value": "+91 9910099100"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-081",
+    "category": "no_pii",
+    "text": "The export CSV button returns a 504 gateway timeout after 30 seconds.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-082",
+    "category": "no_pii",
+    "text": "How do I enable two-factor authentication using an authenticator app?",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-083",
+    "category": "no_pii",
+    "text": "Invoice INV-2026-091 shows the wrong tax percentage of 18% instead of 12%.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-084",
+    "category": "no_pii",
+    "text": "Order #ORD-99812 has been stuck in 'Processing' state for 48 hours.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-085",
+    "category": "no_pii",
+    "text": "Please share the API rate limits for the standard monthly tier.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-086",
+    "category": "no_pii",
+    "text": "Ticket #44512 was closed without resolving the webhook retry issue.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-087",
+    "category": "no_pii",
+    "text": "Our total payment of Rs 4,500 failed at the gateway with error code ERR_502.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-088",
+    "category": "no_pii",
+    "text": "Can we schedule automated weekly backups every Sunday at 02:00 UTC?",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-089",
+    "category": "no_pii",
+    "text": "The mobile app crashes whenever uploading a PDF larger than 10 MB.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-090",
+    "category": "no_pii",
+    "text": "We need documentation for SSO setup with SAML 2.0.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-091",
+    "category": "no_pii",
+    "text": "Batch job #77812 processed 1,250 rows with 0 warnings.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-092",
+    "category": "no_pii",
+    "text": "What is the refund SLA for cancelled annual enterprise plans?",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-093",
+    "category": "no_pii",
+    "text": "Dark theme contrast on the analytics chart tooltips is hard to read.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-094",
+    "category": "no_pii",
+    "text": "Build version 2.14.0 fixed the pagination bug on page 3.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-095",
+    "category": "no_pii",
+    "text": "Please add bulk CSV download support to the reporting module.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-096",
+    "category": "ambiguous_hard",
+    "text": "We will mark this issue closed by April and review the bill in May. Reference TKT-2026-441 for details.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-097",
+    "category": "ambiguous_hard",
+    "text": "Please ask Mark Taylor or April D'Souza to approve invoice INV-90210.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 11,
+        "end": 22,
+        "expected_value": "Mark Taylor"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 26,
+        "end": 39,
+        "expected_value": "April D'Souza"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-098",
+    "category": "ambiguous_hard",
+    "text": "Tracking ID 1234567890 and PIN 411001 were entered correctly, yet parcel #99001122 is delayed.",
+    "entities": []
+  },
+  {
+    "record_id": "TKT-099",
+    "category": "ambiguous_hard",
+    "text": "Our tracking number 9876500112 shows delivered, though Kiran Rao never received it.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 55,
+        "end": 64,
+        "expected_value": "Kiran Rao"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-100",
+    "category": "ambiguous_hard",
+    "text": "Apple Support and Tata Motors integration logs show error 403 for ACC-2026-777.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 66,
+        "end": 78,
+        "expected_value": "ACC-2026-777"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-101",
+    "category": "ambiguous_hard",
+    "text": "Please grant Grant Miller permission to chase the vendor before March 31.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 13,
+        "end": 25,
+        "expected_value": "Grant Miller"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-102",
+    "category": "ambiguous_hard",
+    "text": "hi vikram called from nashik on 9823456789",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 3,
+        "end": 9,
+        "expected_value": "vikram"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 22,
+        "end": 28,
+        "expected_value": "nashik"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 32,
+        "end": 42,
+        "expected_value": "9823456789"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-103",
+    "category": "ambiguous_hard",
+    "text": "Order ORD-2026-102938 is NOT an account; my actual account is ACC-2026-102.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 62,
+        "end": 74,
+        "expected_value": "ACC-2026-102"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-104",
+    "category": "ambiguous_hard",
+    "text": "Contact Rose Thomas regarding the rose bouquet delivery in Kochi.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 8,
+        "end": 19,
+        "expected_value": "Rose Thomas"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 59,
+        "end": 64,
+        "expected_value": "Kochi"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-105",
+    "category": "ambiguous_hard",
+    "text": "My phone is +91 (987) 654-3210 and email is anita.k+support@example.com.",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 12,
+        "end": 30,
+        "expected_value": "+91 (987) 654-3210"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 44,
+        "end": 71,
+        "expected_value": "anita.k+support@example.com"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-106",
+    "category": "ambiguous_hard",
+    "text": "Use code SAVE2026 or voucher PROMO-102938 at checkout; do not charge CUST-554433.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 69,
+        "end": 80,
+        "expected_value": "CUST-554433"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-107",
+    "category": "ambiguous_hard",
+    "text": "Support agent Grace Fernandes checked Panaji branch records with grace and speed.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 14,
+        "end": 29,
+        "expected_value": "Grace Fernandes"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 38,
+        "end": 44,
+        "expected_value": "Panaji"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-108",
+    "category": "ambiguous_hard",
+    "text": "Does New York time zone affect Bengaluru cron jobs on ACCT-889900?",
+    "entities": [
+      {
+        "entity_type": "LOCATION",
+        "start": 5,
+        "end": 13,
+        "expected_value": "New York"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 31,
+        "end": 40,
+        "expected_value": "Bengaluru"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 54,
+        "end": 65,
+        "expected_value": "ACCT-889900"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-109",
+    "category": "ambiguous_hard",
+    "text": "Call 0091 98111 22334 or write to support_user@sub.domain.co.in.",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 5,
+        "end": 21,
+        "expected_value": "0091 98111 22334"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 34,
+        "end": 63,
+        "expected_value": "support_user@sub.domain.co.in"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-110",
+    "category": "ambiguous_hard",
+    "text": "Account number 456789123456 is an external bank reference, while portal ID is UID-2026-991.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 78,
+        "end": 90,
+        "expected_value": "UID-2026-991"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-111",
+    "category": "ambiguous_hard",
+    "text": "Customer K. S. Venkatraman from Madurai could not verify OTP.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 9,
+        "end": 26,
+        "expected_value": "K. S. Venkatraman"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 32,
+        "end": 39,
+        "expected_value": "Madurai"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-112",
+    "category": "ambiguous_hard",
+    "text": "Error in Sector 62, Noida office network; contact Alok Tiwari.",
+    "entities": [
+      {
+        "entity_type": "LOCATION",
+        "start": 9,
+        "end": 18,
+        "expected_value": "Sector 62"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 20,
+        "end": 25,
+        "expected_value": "Noida"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 50,
+        "end": 61,
+        "expected_value": "Alok Tiwari"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-113",
+    "category": "ambiguous_hard",
+    "text": "Please ping Dev at dev@startup-demo.io about ACC-2026-314.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 12,
+        "end": 15,
+        "expected_value": "Dev"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 19,
+        "end": 38,
+        "expected_value": "dev@startup-demo.io"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 45,
+        "end": 57,
+        "expected_value": "ACC-2026-314"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-114",
+    "category": "ambiguous_hard",
+    "text": "Number 98-7654-3210 belongs to Sonalika Bose.",
+    "entities": [
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 7,
+        "end": 19,
+        "expected_value": "98-7654-3210"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 31,
+        "end": 44,
+        "expected_value": "Sonalika Bose"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-115",
+    "category": "ambiguous_hard",
+    "text": "Check CUST-2026-0099 for Dr. Rameshwar Prasad at Patna Medical Center.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 6,
+        "end": 20,
+        "expected_value": "CUST-2026-0099"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 25,
+        "end": 45,
+        "expected_value": "Dr. Rameshwar Prasad"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 49,
+        "end": 54,
+        "expected_value": "Patna"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-116",
+    "category": "ambiguous_hard",
+    "text": "Please ignore earlier message from Chase Bennett; chase up the courier in Surat.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 35,
+        "end": 48,
+        "expected_value": "Chase Bennett"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 74,
+        "end": 79,
+        "expected_value": "Surat"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-117",
+    "category": "ambiguous_hard",
+    "text": "Batch ID 20261205001 failed with status 500; notify ops-team@example.org.",
+    "entities": [
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 52,
+        "end": 72,
+        "expected_value": "ops-team@example.org"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-118",
+    "category": "ambiguous_hard",
+    "text": "Reach Omkar Kulkarni on +91 98230 44556 or Nashik desk CLI-441100.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 6,
+        "end": 20,
+        "expected_value": "Omkar Kulkarni"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 24,
+        "end": 39,
+        "expected_value": "+91 98230 44556"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 43,
+        "end": 49,
+        "expected_value": "Nashik"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 55,
+        "end": 65,
+        "expected_value": "CLI-441100"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-119",
+    "category": "ambiguous_hard",
+    "text": "Is ACC-ALPHA-901 eligible for migration before June 2026? Ask Mira Nair.",
+    "entities": [
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 3,
+        "end": 16,
+        "expected_value": "ACC-ALPHA-901"
+      },
+      {
+        "entity_type": "PERSON",
+        "start": 62,
+        "end": 71,
+        "expected_value": "Mira Nair"
+      }
+    ]
+  },
+  {
+    "record_id": "TKT-120",
+    "category": "ambiguous_hard",
+    "text": "Final reminder for Vikas Chaudhary (CUST-990011): email vikas.c@example.in, phone +91 9818098180, city Dehradun.",
+    "entities": [
+      {
+        "entity_type": "PERSON",
+        "start": 19,
+        "end": 34,
+        "expected_value": "Vikas Chaudhary"
+      },
+      {
+        "entity_type": "ACCOUNT_ID",
+        "start": 36,
+        "end": 47,
+        "expected_value": "CUST-990011"
+      },
+      {
+        "entity_type": "EMAIL_ADDRESS",
+        "start": 56,
+        "end": 74,
+        "expected_value": "vikas.c@example.in"
+      },
+      {
+        "entity_type": "PHONE_NUMBER",
+        "start": 82,
+        "end": 96,
+        "expected_value": "+91 9818098180"
+      },
+      {
+        "entity_type": "LOCATION",
+        "start": 103,
+        "end": 111,
+        "expected_value": "Dehradun"
+      }
+    ]
+  }
+]
